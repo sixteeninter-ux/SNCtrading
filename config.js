@@ -1,0 +1,1 @@
+window.SNC_CONFIG={chainId:"0x38",rpc:"https://bsc-dataseed.binance.org/",trading:"0x13651C2EA6062D21b65fd74B3a0Abf86BaF7DeE5",snc:"0x2867a0c24f1C8d0F79FD574a849bF232a3C573a7",usdt:"0x55d398326f99059fF775485246999027B3197955"};
